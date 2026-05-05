@@ -1,11 +1,44 @@
-<div align="center">
+# SpecMaster: Technical Specification Builder (Angular Version)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A professional-grade web application designed to help software architects and developers build high-quality Technical Specification Documents. Built with modern Angular.
 
-  <h1>Built with AI Studio</h2>
+## Tech Stack
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+This application has been migrated from React to **Angular 19**:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- **Framework**: [Angular 19](https://angular.dev/) (Standalone Components)
+- **State Management**: Angular Signals
+- **Build Tool**: [Vite 6](https://vitejs.dev/) via [AnalogJS](https://analogjs.org/)
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **Icons**: [Lucide Angular](https://lucide.dev/guide/angular)
+- **Rich Text**: [ngx-markdown](https://github.com/jirikrepl/ngx-markdown)
 
-</div>
+## Features
+
+- **Document Templates**: Choose between "New Project" or "Fix/Enhancement" templates.
+- **Signal-Based Data Binding**: Real-time updates using modern Angular state management.
+- **Image Integration**: Direct support for pasting images into Markdown fields.
+- **Professional Export**: Live print-preview and PDF-ready output.
+
+## Prerequisites
+
+- **Node.js**: Version 18.20.0 or later
+- **Package Manager**: npm
+
+## Getting Started
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start development server:
+   ```bash
+   npm run dev
+   ```
+3. Build for production:
+   ```bash
+   npm run build
+   ```
+
+## Note on Architecture
+This app uses **Standalone Components**, meaning no traditional `AppModule`. Configuration is managed in `main.ts` using `bootstrapApplication`. Icons are centrally managed in `src/app/lucide-icons.module.ts`.
